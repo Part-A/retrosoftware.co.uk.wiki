@@ -36,9 +36,9 @@ COMING SOON
 ##### Screenshots
 
 ![Bandit Kings for Ancient Acorns WIP screenshot, Posted: 21:28, 07 Aug
-2013](https://github.com/stardot/retrosoftware.co.uk/blob/master/retrosoftwarecouk_wiki-20160918-wikidump/images/banditkingsforancientacorns.png "wikilink")
+2013](https://github.com/stardot/retrosoftware.co.uk/blob/master/retrosoftwarecouk_wiki-20160918-wikidump/images/Banditkingsforancientacorns.png "wikilink")
 
-![what is this here](https://github.com/stardot/retrosoftware.co.uk/blob/master/retrosoftwarecouk_wiki-20160918-wikidump/images/banditkingsforancientacorns.png)
+![what is this here](https://github.com/stardot/retrosoftware.co.uk/blob/master/retrosoftwarecouk_wiki-20160918-wikidump/images/Banditkingsforancientacorns.png)
 
 ***Bandit Kings for Ancient Acorns* WIP screenshot**
 *Posted: 21:28, 07 Aug 2013*

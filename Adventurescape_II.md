@@ -1,0 +1,1 @@
+1.  REDIRECT [Adventurescape V](/Adventurescape_V "wikilink")
